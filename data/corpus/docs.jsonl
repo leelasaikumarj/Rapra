@@ -1,0 +1,13 @@
+{"id": "d0", "title": "LyraVision", "text": "LyraVision models are quantized to INT8 for performance. LyraVision is a tiny vision model package for edge cameras. Settings can be tuned per environment."}
+{"id": "d1", "title": "LyraVision", "text": "LyraVision can export detections in COCO JSON format. It provides on-device object detection for five classes by default. The pipeline includes frame differencing to reduce false positives."}
+{"id": "d2", "title": "LyraVision", "text": "LyraVision release notes mention minor UI tweaks and logging improvements."}
+{"id": "d3", "title": "PoseidonFS", "text": "PoseidonFS is an object store optimized for large sequential writes."}
+{"id": "d4", "title": "PoseidonFS", "text": "Data is erasure-coded with a 6+3 scheme by default. It includes S3-compatible APIs and lifecycle policies."}
+{"id": "d5", "title": "PoseidonFS", "text": "PoseidonFS uses a tiered cache with NVMe and RAM. Audit logs are retained for 365 days."}
+{"id": "d6", "title": "PoseidonFS", "text": "Users on forums discussed PoseidonFS tutorials and workshop schedules."}
+{"id": "d7", "title": "PoseidonFS", "text": "Users on forums discussed PoseidonFS tutorials and workshop schedules."}
+{"id": "d8", "title": "PoseidonFS", "text": "PoseidonFS release notes mention minor UI tweaks and logging improvements."}
+{"id": "d9", "title": "QuasarMQ", "text": "QuasarMQ supports QoS levels 0, 1, and 2 similar to MQTT. The CLI CLI command to view topics is `quasarmq topics list`. Defaults are sensible for most users."}
+{"id": "d10", "title": "QuasarMQ", "text": "The persistence layer is based on an append-only log. It implements a topic-based publish/subscribe model."}
+{"id": "d11", "title": "QuasarMQ", "text": "QuasarMQ is a message broker optimized for IoT telemetry."}
+{"id": "d12", "title": "QuasarMQ", "text": "Users on forums discussed QuasarMQ tutorials and workshop schedules."}

@@ -1,0 +1,17 @@
+{
+  "q0": "LyraVision models are quantized to INT8 for performance",
+  "q1": "LyraVision models are quantized to INT8 for performance",
+  "q2": "LyraVision models are quantized to INT8 for performance",
+  "q3": "LyraVision models are quantized to INT8 for performance",
+  "q4": "LyraVision models are quantized to INT8 for performance",
+  "q5": "Users on forums discussed PoseidonFS tutorials and workshop schedules",
+  "q6": "Users on forums discussed PoseidonFS tutorials and workshop schedules",
+  "q7": "Data is erasure-coded with a 6+3 scheme by default",
+  "q8": "Users on forums discussed PoseidonFS tutorials and workshop schedules",
+  "q9": "Users on forums discussed PoseidonFS tutorials and workshop schedules",
+  "q10": "Users on forums discussed QuasarMQ tutorials and workshop schedules",
+  "q11": "Users on forums discussed QuasarMQ tutorials and workshop schedules",
+  "q12": "Users on forums discussed QuasarMQ tutorials and workshop schedules",
+  "q13": "QuasarMQ supports QoS levels 0, 1, and 2 similar to MQTT",
+  "q14": "Users on forums discussed QuasarMQ tutorials and workshop schedules"
+}
